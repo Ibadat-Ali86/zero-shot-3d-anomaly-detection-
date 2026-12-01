@@ -21,7 +21,7 @@ The full structured registry is `experiment_registry.json`. Discovered result di
 | `paper_claimed_cvpr2026_v3` | historical/diagnostic | 24 | 3 | 5 | 5 | 2 |
 | `paper_claimed_cvpr2026_v4` | historical/diagnostic | 1092 | 124 | 363 | 242 | 121 |
 | `paper_claimed_cvpr2026_v5` | historical/diagnostic | 42 | 7 | 9 | 9 | 4 |
-| `paper_claimed_cvpr2026_v6` | supporting protocol; coverage not inferred from folder | 504 | 67 | 162 | 113 | 50 |
+| `paper_claimed_cvpr2026_v6` | 60/60 evaluation completion markers verified | 504 | 67 | 162 | 113 | 50 |
 | `paper_claimed_cvpr2026_v7_object_forensics` | historical/diagnostic | 6 | 4 | 0 | 0 | 0 |
 | `paper_claimed_cvpr2026_v8_normalization` | historical/diagnostic | 18 | 12 | 0 | 0 | 0 |
 | `paper_claimed_cvpr2026_v9_allseeds` | historical/diagnostic | 217 | 109 | 0 | 54 | 0 |

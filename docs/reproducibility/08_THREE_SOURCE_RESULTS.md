@@ -11,4 +11,4 @@ V6 is separate from the primary full-category experiments. It uses three sources
 | Point AP | 16.53% | 26.36% |
 | Legacy AU-PRO | 81.32% | 81.32% |
 
-These supplied summary values are kept separate. Confirm their exact aggregation against the CSVs under `results/paper_claimed_cvpr2026_v6/three_source_10seed` before reuse.
+Coverage audit found 60/60 evaluation completion markers. The result CSVs match the displayed means at the shown rounding. The training tree contains 50 regular checkpoint files plus 10 symlinked checkpoint directories; the V6 seed-111 Real3D car checkpoint resolves to the V3 seed-111 file. These metrics remain separate from the primary full-category tables.

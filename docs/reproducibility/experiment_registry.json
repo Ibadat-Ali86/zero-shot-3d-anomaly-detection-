@@ -1479,7 +1479,7 @@
         120
       ],
       "expected_runs": 60,
-      "completed_runs": null,
+      "completed_runs": 60,
       "training_script": "train.py (where root orchestrator used; per-version scripts are listed in file inventory)",
       "evaluation_script": null,
       "configuration_paths": [
@@ -1541,8 +1541,8 @@
       "json_files": 162,
       "log_files": 113,
       "metrics_available": "inspect saved CSVs",
-      "status": "supporting protocol; coverage not inferred from folder",
-      "notes": "Three sources per dataset \u00d7 seeds 111-120. Seed-111 Real3D car run is a symlink to the V3 seed-111 run; inventory records it as an alias.",
+      "status": "60/60 evaluation completion markers verified",
+      "notes": "Three sources per dataset \u00d7 seeds 111-120. Evaluation has 60/60 completion markers; 50 regular checkpoint files and 10 symlink aliases. Seed-111 Real3D car is a symlink to the V3 seed-111 run. V6 summary means match saved CSVs at displayed rounding.",
       "checkpoint_paths": [
         "results/paper_claimed_cvpr2026_v6/three_source_10seed/train/AnomalyShapeNet/bowl5/run_08_seed119/best.pth",
         "results/paper_claimed_cvpr2026_v6/three_source_10seed/train/AnomalyShapeNet/bowl5/run_07_seed118/best.pth",
@@ -1619,7 +1619,8 @@
       "evaluation_scripts": [
         "test.py",
         "test_standard_aupro.py"
-      ]
+      ],
+      "checkpoint_aliases_observed": 10
     },
     {
       "experiment_name": "paper_claimed_cvpr2026_v7_object_forensics",
