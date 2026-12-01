@@ -1,0 +1,11 @@
+[
+  {
+    "class": "jar0",
+    "run_idx": 0,
+    "seed": 111,
+    "best_epoch": 1,
+    "best_loss": 2.052323545728411,
+    "elapsed_sec": 5.207778215408325,
+    "run_dir": "./outputs/smoke_test_retry/AnomalyShapeNet/jar0/run_00_seed111"
+  }
+]

@@ -1,0 +1,4 @@
+dataset,source_class,seed,unseen_classes,object_auroc_pct,object_ap_pct,object_f1max_pct,sampled_aupro_pct,sampled_auroc_pct,sampled_ap_pct,fullres_aupro_pct,fullres_auroc_pct,fullres_ap_pct
+AnomalyShapeNet,jar0,111,39,67.89168,74.69178,78.17313,57.60429,86.71204,26.77941,56.22704,86.78165,26.73512
+AnomalyShapeNet,cup0,111,39,70.21063,77.22942,77.73613,58.62909,88.58364,29.23463,56.60906,88.44859,29.22684
+AnomalyShapeNet,bowl5,111,39,67.26534,73.85568,75.43242,56.62668,84.48451,25.14059,55.43026,84.28565,25.3454

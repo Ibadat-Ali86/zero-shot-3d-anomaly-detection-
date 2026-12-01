@@ -1,0 +1,11 @@
+Audit date: 2026-12-01
+Conda environment: btp-repro
+Python: 3.10.22 (GCC 14.3.0)
+PyTorch: 2.1.0+cu121
+PyTorch CUDA: 12.1
+CUDA available: True
+GPU: NVIDIA GeForce RTX 4080
+Driver: 570.211.01
+System nvcc: CUDA 12.0 V12.0.140
+System GCC: 13.3.0
+Note: this is a machine-specific observed snapshot. requirements.txt has local absolute references and is not a portable lock file.

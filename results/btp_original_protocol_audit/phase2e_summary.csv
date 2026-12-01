@@ -1,0 +1,13 @@
+dataset,method,mean_AUROC_pct,std_AUROC_pct
+Real3D,global_only,57.063367,0.0
+Real3D,patch_raw,64.849654,0.824795
+Real3D,patch_cosine,63.542322,1.705924
+Real3D,original_fusion,64.90089,0.817862
+Real3D,cosine_equal,62.432302,0.283596
+Real3D,cosine_mixed,61.401651,0.167328
+AnomalyShapeNet,global_only,58.334461,0.0
+AnomalyShapeNet,patch_raw,70.740168,0.45544
+AnomalyShapeNet,patch_cosine,67.641254,1.635011
+AnomalyShapeNet,original_fusion,70.799195,0.447331
+AnomalyShapeNet,cosine_equal,66.613329,0.596833
+AnomalyShapeNet,cosine_mixed,64.330392,0.470282

@@ -1,0 +1,12 @@
+{
+  "train.py": {
+    "original_sha256": "883a0621c15ff94617728e2d0e4ec43cb32e4bdb89aa45b1528fff71c140152a",
+    "candidate": "btp_repro_tools/promptfix_candidate_v10/train_promptfix.py",
+    "replacement_count": 1
+  },
+  "btp_repro_tools/test_cvpr2026_original.py": {
+    "original_sha256": "b2ca8ec9d6f85f56624cfbe895ea254669913d4a0d2f942cdeb120bee59387cc",
+    "candidate": "btp_repro_tools/promptfix_candidate_v10/test_promptfix.py",
+    "replacement_count": 1
+  }
+}
