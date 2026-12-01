@@ -1,0 +1,4 @@
+dataset,source_class,seed,unseen_classes,object_auroc_pct,object_ap_pct,object_f1max_pct,sampled_aupro_pct,sampled_auroc_pct,sampled_ap_pct,fullres_aupro_pct,fullres_auroc_pct,fullres_ap_pct
+Real3D,car,111,11,67.75647,71.10574,72.23509,55.22445,82.50576,13.7314,54.26642,81.69342,14.69945
+Real3D,chicken,111,11,68.28675,70.05204,73.44279,52.68258,80.82732,18.14678,51.07559,80.55332,18.35721
+Real3D,gemstone,111,11,63.2715,66.97627,71.15836,63.26041,86.47918,16.91485,56.40353,85.42665,17.60666

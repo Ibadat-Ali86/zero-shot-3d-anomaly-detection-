@@ -1,0 +1,13 @@
+dataset,metric,mean_pct,n_training_sources,n_seeds,seed_std_pct
+Real3D,Object AUROC,64.20981200897867,3,1,
+Real3D,Object AP,66.28949400955378,3,1,
+Real3D,Object F1max,72.5111699245193,3,1,
+Real3D,Point AUROC,82.9735978675224,3,1,
+Real3D,Point AP,15.879726214752804,3,1,
+Real3D,Historical point coverage AUC,80.93152175609185,3,1,
+AnomalyShapeNet,Object AUROC,71.14379287078245,3,1,
+AnomalyShapeNet,Object AP,77.19093426105282,3,1,
+AnomalyShapeNet,Object F1max,77.8826767500319,3,1,
+AnomalyShapeNet,Point AUROC,86.4129320219594,3,1,
+AnomalyShapeNet,Point AP,26.179179507506678,3,1,
+AnomalyShapeNet,Historical point coverage AUC,81.46571892568738,3,1,

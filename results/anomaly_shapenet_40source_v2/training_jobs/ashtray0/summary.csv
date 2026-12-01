@@ -1,0 +1,2 @@
+timestamp,dataset,class,run_idx,seed,best_epoch,best_loss,run_dir
+2026-11-30 19:17:15,AnomalyShapeNet,ashtray0,0,111,100,1.221451,results/anomaly_shapenet_40source_v2/training_jobs/ashtray0/AnomalyShapeNet/ashtray0/run_00_seed111

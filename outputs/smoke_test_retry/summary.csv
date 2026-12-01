@@ -1,0 +1,2 @@
+timestamp,dataset,class,run_idx,seed,best_epoch,best_loss,run_dir
+2026-11-14 00:19:42,AnomalyShapeNet,jar0,0,111,1,2.052324,./outputs/smoke_test_retry/AnomalyShapeNet/jar0/run_00_seed111

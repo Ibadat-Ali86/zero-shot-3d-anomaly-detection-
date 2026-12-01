@@ -1,0 +1,4 @@
+dataset,metric,updated_github_pct,our_pct,our_source_sd_pct,difference_pp
+Real3D,object_auroc_pct,66.6,66.43824,2.75526,-0.16176
+Real3D,object_ap_pct,69.29,69.37802,2.14566,0.08802
+Real3D,object_f1max_pct,72.84,72.27875,1.14284,-0.56125

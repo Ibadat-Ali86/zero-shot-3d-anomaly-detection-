@@ -1,0 +1,11 @@
+[
+  {
+    "class": "ashtray0",
+    "run_idx": 0,
+    "seed": 111,
+    "best_epoch": 100,
+    "best_loss": 1.2214512356689997,
+    "elapsed_sec": 160.8283314704895,
+    "run_dir": "results/anomaly_shapenet_40source_v2/training_jobs/ashtray0/AnomalyShapeNet/ashtray0/run_00_seed111"
+  }
+]
